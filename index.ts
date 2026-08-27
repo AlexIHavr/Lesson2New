@@ -1,3 +1,3 @@
-import { NAME } from './name';
+import { NAME } from "./name";
 
 console.log(NAME);
